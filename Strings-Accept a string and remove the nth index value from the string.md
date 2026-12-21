@@ -19,4 +19,8 @@ Add Code Here
 
 ## Output
 
+![Output](screenshots/q3_output.png)
+
 ## Result
+
+Thus the program was executed successfully.

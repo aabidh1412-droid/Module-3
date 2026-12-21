@@ -14,4 +14,8 @@ Add code here
 
 ## Output
 
+![Output](screenshots/q1_output.png)
+
 ## Result
+
+Thus the program was executed successfully.

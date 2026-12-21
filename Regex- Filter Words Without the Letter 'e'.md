@@ -17,4 +17,8 @@ To write a Python program that filters out and returns all elements from a list 
 Add code here
 ## Output
 
+![Output](screenshots/q2_output.png)
+
 ## Result
+
+Thus the program was executed successfully.
